@@ -3,8 +3,8 @@
     "name": "jiten_freq_global.zip",
     "address": "https://api.jiten.moe/api/frequency-list/download",
     "kind": "url",
-    "version": "2026-11-30",
-    "sha256": "4264e29595ea038f1c137323b80aecd56be9ad89e01a8ad9a477248bdf999079"
+    "version": "2026-12-07",
+    "sha256": "5717ad2be742c43c1f70a803079bee6578c3dc1c6a867c2139e2f9b97321dd6c"
   },
   "jiten_kanji_freq.zip": {
     "name": "jiten_kanji_freq.zip",
